@@ -1108,7 +1108,7 @@ else
         unicycler \
             -t $(nproc --ignore=1) \
             --spades_options "--cov-cutoff auto" \
-            --min_fasta_length 200 \
+            --min_fasta_length 1000 \
             -1 "${r1}" \
             -2 "${r2}" \
             -o "${out_dir}"

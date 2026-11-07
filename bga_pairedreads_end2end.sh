@@ -2,7 +2,7 @@
 # Bash script for bacterial genome assembly from short-read sequencing data (end-to-end worflow)
 #
 # Author: Marcus Vinicius Canário Viana
-# Date: 26/10/2026
+# Date: 07/11/2026
 # Repository: https://github.com/canarioviana/bacterial_genome_assembly
 # More info: see README.md in the repository
 #
@@ -396,7 +396,7 @@ else
     # Activate Conda environment
     conda activate fastqc
     # Run main software
-    fastqc -t $(nproc --ignore=1) "${fq_files[@]}" -o 2_fastqc
+    fastqc -t $(nproc --ignore=1) "${fq_files[@]}" --outdir 2_fastqc
     # Deactivate Conda environment
     conda deactivate
 
@@ -919,7 +919,7 @@ else
     # Activate Conda environment
     conda activate fastqc
     # Run main software
-    fastqc -t $(nproc --ignore=1) 3_fastp_downsampling/*.gz -o 4_fastqc
+    fastqc -t $(nproc --ignore=1) 3_fastp_downsampling/*.gz --outdir 4_fastqc
     # Deactivate Conda environment
     conda deactivate
 

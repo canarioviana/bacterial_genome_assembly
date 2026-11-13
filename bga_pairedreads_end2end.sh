@@ -2050,7 +2050,7 @@ merge_tsv_files() {
         else
             tail -n +2 "$file" >> "$output_file"
         fi
-    done < <(find "$search_dir" -maxdepth 2 -type f -name "$pattern")
+    done < <(find "$search_dir" -maxdepth 2 -type f -name "$pattern" | sort)
 }
 
 # Inform the output file
@@ -2123,6 +2123,7 @@ else
 
         # Run the software
         mob_recon -n $(nproc --ignore=1) \
+            --sample_id "${sample}" \
             --infile "${file}" \
             --outdir "$outdir"
 

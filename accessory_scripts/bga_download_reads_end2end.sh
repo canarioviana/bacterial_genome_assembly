@@ -10,10 +10,10 @@
 #
 # **A. Create the input file**
 #
-# 1. Create a **tab-separated file** named **"1_reads_accessions.tsv"**.
+# 1. Create a **tab-separated file** named **"0_reads_accessions.tsv"**.
 # 2. This file **must contain** the NCBI SRA **accession number** in the first column and the **sample name** in the second column. Other columns will be ignored.
 # 3. **Do not use** special characters in the sample names.
-# 4. Place the **"1_reads_accessions.tsv"** file in the working directory.
+# 4. Place the **"0_reads_accessions.tsv"** file in the working directory.
 #
 # **B. Execution**
 #
@@ -57,9 +57,9 @@ fi
 rm -f 1_reads_single-end.tsv
 rm -f 1_reads_paired-end.tsv
 
-# Verify the presence of the file 1_reads_accessions.tsv with a list of accessions
-if [ -f 1_reads_accessions.tsv ]; then
-    echo "The file 1_reads_accessions.tsv was found. The sequencing reads will be downloaded."
+# Verify the presence of the file 0_reads_accessions.tsv with a list of accessions
+if [ -f 0_reads_accessions.tsv ]; then
+    echo "The file 0_reads_accessions.tsv was found. The sequencing reads will be downloaded."
 
     # Create output directory 
     mkdir -p 1_reads
@@ -119,11 +119,11 @@ if [ -f 1_reads_accessions.tsv ]; then
                 cd ..
             fi
         fi
-    done < 1_reads_accessions.tsv
+    done < 0_reads_accessions.tsv
     echo "Download process complete. Deactivating the environment."
     # Deactivate Conda environment
     conda deactivate
 else
-    echo "The file 1_reads_accessions.tsv was not found."
+    echo "The file 0_reads_accessions.tsv was not found."
     exit 1
 fi

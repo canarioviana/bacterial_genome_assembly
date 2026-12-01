@@ -696,6 +696,7 @@ conda activate gtdbtk
 # Run the program
 gtdbtk classify_wf \
 --cpus $(nproc --ignore=1) \
+--extension fasta \
 --genome_dir 6_assemblies \
 --out_dir 8_gtdbtk
 # Copy and rename output files

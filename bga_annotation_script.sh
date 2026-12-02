@@ -369,7 +369,8 @@ rm -r 12_crisprcasfinder
 # Send the GenBank file (*.gb, *.gbk or *.gbff) or the chromosome file (*.fasta)
 
 ############################################################
-## VIBRANT
+## VIBRANT (Prophage prediction)
+
 # Create an output directory
 mkdir -p 12_vibrant
 
@@ -439,12 +440,22 @@ zip -r 12_fastmlst.zip 12_fastmlst
 rm -r 12_fastmlst
 
 ############################################################
-## PubMLST
+## PubMLST (Multi-Locus Sequence Typing)
 
 # https://pubmlst.org/organisms
 # Enter the organism page, enter Typing page
 # "Query a sequence" -> "Single sequence"
-# Send the chromosome file (*.fasta) and click on "Submit"
+# Send the chromosome file (*.fna) and click on "Submit"
+
+############################################################
+## BIGSdb-Pasteur (Multi-Locus Sequence Typing)
+
+# https://bigsdb.pasteur.fr/
+
+# Enter the organism page, enter "Alleles & profiles database"
+# "Query a sequence" -> "Single sequence"
+# Send the chromosome file (*.fna) and click on "Submit"
+
 
 
 ############################################################

@@ -5,7 +5,7 @@
 # This file uses the .sh extension only to enable Bash syntax highlighting in text editors.
 #
 # Author: Marcus Vinicius Canário Viana
-# Date: 26/03/2026
+# Date: 02/12/2026
 # Repository: https://github.com/canarioviana/bacterial_genome_assembly
 # More info: see README.md in the repository
 
@@ -543,3 +543,5 @@ echo "Compressing output directory"
 tar -c --use-compress-program=pigz -f 12_dbcan.tar.gz 12_dbcan
 # Create checksum file
 md5sum 12_dbcan.tar.gz > 12_dbcan.tar.gz.md5
+# Delete the output directory
+rm -r 12_dbcan

@@ -487,7 +487,7 @@ zip -r 12_eggnog_mapper.zip 12_eggnog_mapper
 rm -r 12_eggnog_mapper emappertmp*
 
 ############################################################
-## COG classifier (Gene functional annotation)
+## COGclassifier (Gene functional annotation)
 
 # Create an output directory
 mkdir 12_cogclassifier

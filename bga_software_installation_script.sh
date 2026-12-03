@@ -5,7 +5,7 @@
 # This file uses the .sh extension only to enable Bash syntax highlighting in text editors.
 #
 # Author: Marcus Vinicius Canário Viana
-# Date: 13/08/2026
+# Date: 02/12/2026
 # Repository: https://github.com/canarioviana/bacterial_genome_assembly
 # More info: see README.md in the repository
 
@@ -447,7 +447,7 @@ amrfinder_update -d /db/amrfinder
 conda deactivate
 
 ##########################################################################
-# COG classifier (Gene functional annotation)
+# COGclassifier (Gene functional annotation)
 # https://github.com/moshi4/COGclassifier
 conda create -n cogclassifier -c bioconda -c conda-forge cogclassifier -y
 

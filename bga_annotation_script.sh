@@ -456,8 +456,6 @@ rm -r 12_fastmlst
 # "Query a sequence" -> "Single sequence"
 # Send the chromosome file (*.fna) and click on "Submit"
 
-
-
 ############################################################
 ## 12) Genome annotation - Functional annotation
 ############################################################
